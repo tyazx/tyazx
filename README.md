@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"The scariest monsters are the ones that lurk within our souls."</i>
+<i>"Peace is not something you wish for; It's something you make, something you do, something you are, and something you give away."</i>
 <br>
-<b>- Edgar Allan Poe</b>
+<b>- John Lennon</b>
 </blockquote>
 </p>
 
