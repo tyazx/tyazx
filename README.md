@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Life is one long process of getting tired."</i>
+<i>"Identify your problems, but give your power and energy to solutions."</i>
 <br>
-<b>- Samuel Butler</b>
+<b>- Tony Robbins</b>
 </blockquote>
 </p>
 
