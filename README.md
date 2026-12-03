@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"When people are free to do as they please, they usually imitate each other."</i>
+<i>"Don't look back - you're not going that way."</i>
 <br>
-<b>- Eric Hoffer</b>
+<b>- Mary Engelbreit</b>
 </blockquote>
 </p>
 
