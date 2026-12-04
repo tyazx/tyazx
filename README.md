@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Don't look back - you're not going that way."</i>
+<i>"You don't have to control your thoughts; you just have to stop letting them control you."</i>
 <br>
-<b>- Mary Engelbreit</b>
+<b>- Dan Millman</b>
 </blockquote>
 </p>
 
