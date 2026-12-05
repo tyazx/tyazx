@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Cease striving. Then there will be transformation."</i>
+<i>"Respect is earned by effort not age, all things age without effort."</i>
 <br>
-<b>- Zhuangzi</b>
+<b>- C. Sean McGee</b>
 </blockquote>
 </p>
 
