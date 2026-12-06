@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Respect is earned by effort not age, all things age without effort."</i>
+<i>"Don't want anything. Then you get everything."</i>
 <br>
-<b>- C. Sean McGee</b>
+<b>- Seungsahn</b>
 </blockquote>
 </p>
 
