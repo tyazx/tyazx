@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"When everything seems to be going against you, remember that the airplane takes off against the wind, not with it."</i>
+<i>"It always started with a dream."</i>
 <br>
-<b>- Henry Ford</b>
+<b>- Conrad Hilton</b>
 </blockquote>
 </p>
 
