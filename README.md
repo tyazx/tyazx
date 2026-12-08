@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"It always started with a dream."</i>
+<i>"Simplicity is a difficult thing to achieve."</i>
 <br>
-<b>- Conrad Hilton</b>
+<b>- Charlie Chaplin</b>
 </blockquote>
 </p>
 
