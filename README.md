@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Believe in yourself! Have faith in your abilities! Without a humble but reasonable confidence in your own powers you cannot be successful or happy."</i>
+<i>"You have the ability, now apply yourself."</i>
 <br>
-<b>- Norman Vincent Peale</b>
+<b>- Benjamin Mays</b>
 </blockquote>
 </p>
 
