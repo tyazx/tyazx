@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Art is the signature of civilizations."</i>
+<i>"Being an intellectual creates a lot of questions and no answers."</i>
 <br>
-<b>- Beverly Sills</b>
+<b>- David Brinkley</b>
 </blockquote>
 </p>
 
