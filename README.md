@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Being an intellectual creates a lot of questions and no answers."</i>
+<i>"In youth we run into difficulties. In old age difficulties run into us."</i>
 <br>
-<b>- David Brinkley</b>
+<b>- Beverly Sills</b>
 </blockquote>
 </p>
 
