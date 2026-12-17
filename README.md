@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"I've always tried to go a step past wherever people expected me to end up."</i>
+<i>"If you do not tell the truth about yourself you cannot tell it about other people."</i>
 <br>
-<b>- Beverly Sills</b>
+<b>- Virginia Woolf</b>
 </blockquote>
 </p>
 
