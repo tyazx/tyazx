@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"The best leaders are constantly learning, curious about where they made mistakes and actively looking for areas where they might have it wrong."</i>
+<i>"Make no small plans for they have no power to stir the soul."</i>
 <br>
-<b>- Jeff Booth</b>
+<b>- Niccolo Machiavelli</b>
 </blockquote>
 </p>
 
