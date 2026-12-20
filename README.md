@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Freedom from desire leads to inner peace."</i>
+<i>"The time is always right to do what is right."</i>
 <br>
-<b>- Lao Tzu</b>
+<b>- Martin Luther King, Jr.</b>
 </blockquote>
 </p>
 
