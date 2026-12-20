@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"The more you like yourself, the less you are like anyone else, which makes you unique."</i>
+<i>"Closing your eyes and listening to silence is self-care."</i>
 <br>
-<b>- Walt Disney</b>
+<b>- Maxime Lagace</b>
 </blockquote>
 </p>
 
