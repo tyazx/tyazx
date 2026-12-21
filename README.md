@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"It doesn't matter how much you want. What really matters is how much you want it."</i>
+<i>"In the beginner's mind there are many possibilities, but in the expert's mind there are few."</i>
 <br>
-<b>- Ralph Marston</b>
+<b>- Shunryu Suzuki</b>
 </blockquote>
 </p>
 
