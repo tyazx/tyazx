@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"If you want to know what God thinks about money just look at the people He gives it to."</i>
+<i>"It doesn't matter how much you want. What really matters is how much you want it."</i>
 <br>
-<b>- Alexander Pope</b>
+<b>- Ralph Marston</b>
 </blockquote>
 </p>
 
