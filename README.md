@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"The only way to entertain some folks is to listen to them."</i>
+<i>"Trust, but verify."</i>
 <br>
-<b>- David Brinkley</b>
+<b>- Ronald Reagan</b>
 </blockquote>
 </p>
 
