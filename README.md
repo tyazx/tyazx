@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Relax. Nothing is under control."</i>
+<i>"Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful."</i>
 <br>
-<b>- Adi Da Samraj</b>
+<b>- Colin R. Davis</b>
 </blockquote>
 </p>
 
