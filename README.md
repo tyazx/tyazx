@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Success is doing what you want to do, when you want, where you want, with whom you want, as much as you want."</i>
+<i>"Show me a hero, and I'll write you a tragedy."</i>
 <br>
-<b>- Tony Robbins</b>
+<b>- F. Scott Fitzgerald</b>
 </blockquote>
 </p>
 
