@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Show me a hero, and I'll write you a tragedy."</i>
+<i>"What you do today can improve all your tomorrows."</i>
 <br>
-<b>- F. Scott Fitzgerald</b>
+<b>- Ralph Marston</b>
 </blockquote>
 </p>
 
