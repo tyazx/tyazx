@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Keep your friends close, and your enemies closer."</i>
+<i>"I learned the value of hard work by working hard."</i>
 <br>
-<b>- Sun Tzu</b>
+<b>- Margaret Mead</b>
 </blockquote>
 </p>
 
