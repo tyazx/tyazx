@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"I learned the value of hard work by working hard."</i>
+<i>"Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work."</i>
 <br>
-<b>- Margaret Mead</b>
+<b>- Steve Jobs</b>
 </blockquote>
 </p>
 
