@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Our view of the world is truly shaped by what we decide to hear."</i>
+<i>"Without the confidence, nothing can be accomplished."</i>
 <br>
-<b>- William James</b>
+<b>- Sathya Sai Baba</b>
 </blockquote>
 </p>
 
